@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FEEDBACK | Dessert First Shop</title>
+    <link rel="stylesheet" href="feedback.css" />
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.14.0/css/all.css"
+        integrity="sha384-HzLeBuhoNPvSl5KYnjx0BT+WB0QEEqLprO+NBkkk5gbc67FTaL7XIGa2w1L0Xbgc" crossorigin="anonymous"
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@400..700&family=Great+Vibes&family=Rubik+Glitch&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/jpg" href="media/Brand Logo.jpg">
+</head>
+
+<!-- DISCLAIMER: DO NOT RUN ON LIVE SERVER AS SOCIAL ICONS WILL DISAPPEAR-->
+
+<body>
+    <!-- Navbar Section -->
+    <nav class="navbar">
+        <div class="navbar__container">
+            <a href="index.html" target="_blank" id="navbar__logo">Dessert First</a>
+            <div class="navbar__toggle" id="mobile-menu">
+                <span class="bar"></span> <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="navbar__menu">
+                <li class="navbar__item">
+                    <a href="index.html" class="navbar__links" id="home-page">Home</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="aboutus.html" class="navbar__links" id="about-page">About Us</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="media/DESSERT FIRST-MENU-2024.pdf" target="_blank" class="navbar__links" id="menu">Menu</a>
+                </li>
+                <li class="navbar__btn">
+                    <a href="#feedback" class="button" id="feedback">Feedback</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- Feedback Section -->
+    <section id="form-section">
+        <h1 class="h1-tag">Your Feedback is important to us</h1>
+        <div class="form__container">
+            <form id="feedback-form" action="feedback.html" method="post">
+                <label for="name">Enter your first name</label>
+                <input type="text" class="form-control" id="name" maxlength="35" required pattern="^[a-zA-Z\s]+$">
+
+                <label for="email">Email address</label>
+                <input type="email" class="form-control" id="email" placeholder="244383P@mymail.nyp.edu.sg" required>
+
+                <label for="number">Contact Number</label>
+                <input type="text" class="form-control" id="phone" placeholder="68001823" pattern="^[689]\d{7}$"
+                    required maxlength="8">
+
+                <label for="feedback-text">Enter your feedback</label>
+                <textarea class="form-control" rows="3" id="feedback-text" required></textarea>
+
+                <input type="submit" value="Submit">
+            </form>
+        </div>
+    </section>
+
+
+
+    <!-- Footer Section -->
+    <div class="footer__container">
+        <section class="social__media">
+            <div class="social__media--wrap">
+                <div class="footer__logo">
+                    <a href="#" id="footer__logo">Dessert First</a>
+                </div>
+                <p class="website__rights">&copy; Dessert First. All rights reserved</p>
+                <div class="social__icons">
+                    <a href="https://www.facebook.com/dessertfirst.com.sg" class="social__icon--link" target="_blank"><i
+                            class="fab fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/dessertfirstsg/" class="social__icon--link" target="_blank"><i
+                            class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="index.js"></script>
+    <script src="feedback.js"></script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="index.js"></script>
+</body>
